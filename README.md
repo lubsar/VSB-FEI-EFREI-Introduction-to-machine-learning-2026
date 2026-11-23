@@ -71,6 +71,13 @@ The eighth exercise is about dimensionality reduction and latent spaces. You sta
 
 > [Google Colab](https://colab.research.google.com/github/lubsar/VSB-FEI-EFREI-Introduction-to-machine-learning-2026/blob/main/iml_08.ipynb)
 
+## Exercise 10
+The tenth exercise has you assemble a complete classification study yourself, from a raw table to a tuned classifier, on the tabular Dry Bean dataset: 16 outline measurements per bean and seven varieties to tell apart. In Part 1 you build a baseline without prepared code — a stratified train / validation / test split, a brief exploration, the choice and justification of a metric, and preprocessing chained with a model in a `Pipeline`. In Part 2 a prepared experiment harness lets you compare model families on the same folds and write Optuna search spaces to tune models of your choice. You then select on validation, read the classification report and confusion matrix, use the test set exactly once, and close with a short summary and a guided AI activity that questions your search space.
+
+> [Jupyter Notebook](https://github.com/lubsar/VSB-FEI-EFREI-Introduction-to-machine-learning-2026/blob/main/iml_10.ipynb)
+
+> [Google Colab](https://colab.research.google.com/github/lubsar/VSB-FEI-EFREI-Introduction-to-machine-learning-2026/blob/main/iml_10.ipynb)
+
 ## How to create a Python Virtual Enviroment named `venv`
 ### Create `venv`
 ```
