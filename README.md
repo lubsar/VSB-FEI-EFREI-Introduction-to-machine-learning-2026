@@ -78,6 +78,13 @@ The tenth exercise has you assemble a complete classification study yourself, fr
 
 > [Google Colab](https://colab.research.google.com/github/lubsar/VSB-FEI-EFREI-Introduction-to-machine-learning-2026/blob/main/iml_10.ipynb)
 
+## Exercise 11
+The final exercise treats regression as a complete modelling task rather than "classification with continuous labels". You compare MAE, RMSE, MAPE and R², inspect residual plots, and contrast one-feature with multivariable linear regression. Ridge and Lasso are explained through their coefficients, and the regression versions of familiar models (Random Forest, histogram gradient boosting) are added. All of them are compared under the same cross-validation protocol on three real datasets: Petrol Consumption, Diabetes and House Prices. The exercise closes with the consequences of a log-transformed target.
+
+> [Jupyter Notebook](https://github.com/lubsar/VSB-FEI-EFREI-Introduction-to-machine-learning-2026/blob/main/iml_11.ipynb)
+
+> [Google Colab](https://colab.research.google.com/github/lubsar/VSB-FEI-EFREI-Introduction-to-machine-learning-2026/blob/main/iml_11.ipynb)
+
 ## How to create a Python Virtual Enviroment named `venv`
 ### Create `venv`
 ```
